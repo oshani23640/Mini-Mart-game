@@ -312,6 +312,7 @@ class GameplayUiController {
             this.puzzleAnswerInput.addEventListener("keydown", (e) => {
                 if (e.key === "Enter") {
                     e.preventDefault();
+                    e.stopPropagation();
                     handler(this.puzzleAnswerInput.value.trim());
                 }
             });
