@@ -18,7 +18,7 @@ class Player {
     // Moves the player back to the start and empties the basket
     reset() {
         this.x = this.startX;
-        this.y = this.startY;
+        this.y = this.startY;  
         this.direction = "down";
         this.basket = [];
     }

@@ -20,7 +20,7 @@ class GameState {
         this.time = this.initialTime;
         this.lives = this.initialLives;
         this.running = false;
-        this.isGameOver = false;
+        this.isGameOver = false;  
         this.isPuzzleModalOpen = false;
         this.isBonusModalOpen = false;
 
